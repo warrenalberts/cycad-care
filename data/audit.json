@@ -1,0 +1,48 @@
+{
+  "entries": [
+    {
+      "user_id": "admin",
+      "entity_type": "auth",
+      "entity_id": "admin",
+      "action": "login",
+      "details": {
+        "success": true
+      },
+      "id": "1771748892675-u4qptsuv8",
+      "timestamp": "2026-02-22T08:28:12.675Z"
+    },
+    {
+      "user_id": "1",
+      "entity_type": "auth",
+      "entity_id": "1",
+      "action": "login",
+      "details": {
+        "success": true
+      },
+      "id": "1771748909543-sem5gdtmf",
+      "timestamp": "2026-02-22T08:28:29.543Z"
+    },
+    {
+      "user_id": "admin",
+      "entity_type": "auth",
+      "entity_id": "admin",
+      "action": "login",
+      "details": {
+        "success": true
+      },
+      "id": "1771748912815-5ge85nsh1",
+      "timestamp": "2026-02-22T08:28:32.815Z"
+    },
+    {
+      "user_id": "1",
+      "entity_type": "auth",
+      "entity_id": "1",
+      "action": "login",
+      "details": {
+        "success": true
+      },
+      "id": "1771748920684-5qlijnghn",
+      "timestamp": "2026-02-22T08:28:40.684Z"
+    }
+  ]
+}

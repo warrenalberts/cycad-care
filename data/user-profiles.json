@@ -1,0 +1,82 @@
+{
+  "profiles": {
+    "1": {
+      "phone": "",
+      "address": {
+        "line1": "",
+        "line2": "",
+        "city": "",
+        "state": "",
+        "postalCode": "",
+        "country": ""
+      },
+      "billing": {
+        "plan": "free",
+        "sameAsAddress": true,
+        "billingAddress": {
+          "line1": "",
+          "line2": "",
+          "city": "",
+          "state": "",
+          "postalCode": "",
+          "country": ""
+        },
+        "cardLast4": "",
+        "cardBrand": "",
+        "billingEmail": ""
+      }
+    },
+    "2": {
+      "phone": "",
+      "address": {
+        "line1": "",
+        "line2": "",
+        "city": "",
+        "state": "",
+        "postalCode": "",
+        "country": ""
+      },
+      "billing": {
+        "plan": "free",
+        "sameAsAddress": true,
+        "billingAddress": {
+          "line1": "",
+          "line2": "",
+          "city": "",
+          "state": "",
+          "postalCode": "",
+          "country": ""
+        },
+        "cardLast4": "",
+        "cardBrand": "",
+        "billingEmail": ""
+      }
+    },
+    "admin": {
+      "phone": "",
+      "address": {
+        "line1": "",
+        "line2": "",
+        "city": "",
+        "state": "",
+        "postalCode": "",
+        "country": ""
+      },
+      "billing": {
+        "plan": "free",
+        "sameAsAddress": true,
+        "billingAddress": {
+          "line1": "",
+          "line2": "",
+          "city": "",
+          "state": "",
+          "postalCode": "",
+          "country": ""
+        },
+        "cardLast4": "",
+        "cardBrand": "",
+        "billingEmail": ""
+      }
+    }
+  }
+}

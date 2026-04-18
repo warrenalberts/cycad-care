@@ -1,0 +1,14 @@
+-- Optional reference: effective-dated dropdown lookup rows (see lib/db-dropdown-lookups.ts).
+-- The app also applies the same shape at runtime (see lib/db-dropdown-lookups.ts).
+--
+-- For each of: plant_statuses, plant_categories, plant_sunlight, plant_offshoot_types, plant_species
+--   1. ADD COLUMN row_id UUID;
+--   2. UPDATE ... SET row_id = gen_random_uuid() WHERE row_id IS NULL;
+--   3. ADD COLUMN effective_from DATE NOT NULL DEFAULT CURRENT_DATE;
+--   4. ADD COLUMN effective_to DATE NULL;
+--   5. ALTER COLUMN row_id SET NOT NULL DEFAULT gen_random_uuid();
+--   6. DROP CONSTRAINT <table>_pkey;
+--   7. ADD PRIMARY KEY (row_id);
+--   8. CREATE INDEX idx_<table>_id_eff ON <table> (id, effective_from DESC);
+--
+-- User-facing APIs use ?asOf=YYYY-MM-DD to resolve which label applies per option id.

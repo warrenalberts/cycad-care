@@ -1,0 +1,64 @@
+<!--
+  Plant Data Portal demo image (Cherry Tomato)
+  License: CC0-1.0 (public domain dedication)
+  Created for this project; no external dependencies.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Cherry tomato plant illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0f2a1f"/>
+    </linearGradient>
+    <linearGradient id="stem" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2e7d32"/>
+      <stop offset="1" stop-color="#1b5e20"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="1040" cy="160" r="120" fill="#2dd4bf" opacity="0.14"/>
+  <circle cx="180" cy="740" r="160" fill="#22c55e" opacity="0.10"/>
+
+  <!-- pot -->
+  <g filter="url(#softShadow)">
+    <path d="M360 740h480l-60 120H420z" fill="#2b2b2b"/>
+    <path d="M410 740h380l-30 60H440z" fill="#3a3a3a"/>
+    <rect x="420" y="700" width="360" height="60" rx="18" fill="#4b5563"/>
+  </g>
+
+  <!-- stem + leaves -->
+  <g>
+    <path d="M600 700 C600 520, 610 420, 660 320 C700 240, 690 190, 640 150"
+          fill="none" stroke="url(#stem)" stroke-width="18" stroke-linecap="round"/>
+    <path d="M600 640 C520 600, 470 530, 500 470 C560 500, 610 560, 600 640Z"
+          fill="#22c55e" opacity="0.95"/>
+    <path d="M620 560 C720 540, 780 470, 760 410 C690 430, 640 490, 620 560Z"
+          fill="#16a34a" opacity="0.95"/>
+    <path d="M640 420 C560 400, 520 340, 545 290 C610 305, 655 350, 640 420Z"
+          fill="#22c55e" opacity="0.92"/>
+  </g>
+
+  <!-- tomatoes -->
+  <g filter="url(#softShadow)">
+    <g transform="translate(0,0)">
+      <circle cx="520" cy="520" r="64" fill="#ef4444"/>
+      <circle cx="588" cy="560" r="52" fill="#f43f5e"/>
+      <circle cx="680" cy="500" r="58" fill="#ef4444"/>
+      <circle cx="640" cy="610" r="46" fill="#f43f5e"/>
+      <circle cx="720" cy="590" r="44" fill="#ef4444"/>
+      <!-- highlights -->
+      <path d="M490 500 C500 470, 525 455, 545 470" fill="none" stroke="#fff" stroke-width="10" opacity="0.22" stroke-linecap="round"/>
+      <path d="M660 485 C670 460, 695 448, 712 462" fill="none" stroke="#fff" stroke-width="10" opacity="0.18" stroke-linecap="round"/>
+      <path d="M570 545 C578 528, 595 520, 606 530" fill="none" stroke="#fff" stroke-width="8" opacity="0.18" stroke-linecap="round"/>
+    </g>
+    <!-- simple calyx -->
+    <g fill="#16a34a" opacity="0.95">
+      <path d="M520 452 l18 26 30-10 -18 26 18 26 -30-10 -18 26 -18-26 -30 10 18-26 -18-26 30 10z"/>
+      <path d="M680 434 l16 24 28-9 -16 24 16 24 -28-9 -16 24 -16-24 -28 9 16-24 -16-24 28 9z"/>
+    </g>
+  </g>
+
+</svg>

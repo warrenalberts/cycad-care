@@ -1,0 +1,203 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/*
+ * Theme: Option 1 — earthy garden palette (no app logic; tokens only).
+ * Bone #E1DBCB, Bison Hide #C5BEAB, Lemon Grass #9CA089,
+ * Battleship Gray #868B6B, Finch #5D624C
+ */
+@layer base {
+  :root {
+    --background: 48 25% 84%;
+    --foreground: 72 13% 34%;
+    --card: 48 20% 72%;
+    --card-foreground: 72 13% 34%;
+    --popover: 48 25% 90%;
+    --popover-foreground: 72 13% 34%;
+    --primary: 77 13% 58%;
+    --primary-foreground: 48 25% 92%;
+    --secondary: 48 18% 68%;
+    --secondary-foreground: 72 13% 34%;
+    --muted: 48 16% 78%;
+    --muted-foreground: 72 13% 48%;
+    --accent: 77 13% 58%;
+    --accent-foreground: 48 25% 92%;
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 48 25% 96%;
+    --border: 72 13% 58%;
+    --input: 48 18% 70%;
+    --ring: 77 13% 50%;
+    --chart-1: 77 13% 58%;
+    --chart-2: 48 20% 62%;
+    --chart-3: 72 13% 48%;
+    --chart-4: 72 13% 40%;
+    --chart-5: 0 65% 48%;
+    --radius: 0.75rem;
+    --sidebar-background: 48 20% 70%;
+    --sidebar-foreground: 72 13% 34%;
+    --sidebar-primary: 77 13% 58%;
+    --sidebar-primary-foreground: 48 25% 92%;
+    --sidebar-accent: 48 22% 76%;
+    --sidebar-accent-foreground: 72 13% 34%;
+    --sidebar-border: 72 13% 52%;
+    --sidebar-ring: 77 13% 50%;
+  }
+  .dark {
+    --background: 48 25% 84%;
+    --foreground: 72 13% 34%;
+    --card: 48 20% 72%;
+    --card-foreground: 72 13% 34%;
+    --popover: 48 25% 90%;
+    --popover-foreground: 72 13% 34%;
+    --primary: 77 13% 58%;
+    --primary-foreground: 48 25% 92%;
+    --secondary: 48 18% 68%;
+    --secondary-foreground: 72 13% 34%;
+    --muted: 48 16% 78%;
+    --muted-foreground: 72 13% 48%;
+    --accent: 77 13% 58%;
+    --accent-foreground: 48 25% 92%;
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 48 25% 96%;
+    --border: 72 13% 58%;
+    --input: 48 18% 70%;
+    --ring: 77 13% 50%;
+    --chart-1: 77 13% 58%;
+    --chart-2: 48 20% 62%;
+    --chart-3: 72 13% 48%;
+    --chart-4: 72 13% 40%;
+    --chart-5: 0 65% 48%;
+    --sidebar-background: 48 20% 70%;
+    --sidebar-foreground: 72 13% 34%;
+    --sidebar-primary: 77 13% 58%;
+    --sidebar-primary-foreground: 48 25% 92%;
+    --sidebar-accent: 48 22% 76%;
+    --sidebar-accent-foreground: 72 13% 34%;
+    --sidebar-border: 72 13% 52%;
+    --sidebar-ring: 77 13% 50%;
+  }
+
+  /* User preference: App colour (#ffbb39, #083c5d, #1d2731, #ffffff) */
+  html[data-color-scheme="app_colour"] {
+    --background: 0 0% 98%;
+    --foreground: 210 26% 15%;
+    --card: 204 28% 96%;
+    --card-foreground: 210 26% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 26% 15%;
+    --primary: 202 84% 20%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 204 32% 90%;
+    --secondary-foreground: 202 84% 18%;
+    --muted: 204 22% 92%;
+    --muted-foreground: 210 18% 38%;
+    --accent: 38 100% 61%;
+    --accent-foreground: 210 26% 15%;
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 204 26% 82%;
+    --input: 204 24% 88%;
+    --ring: 38 95% 52%;
+    --chart-1: 202 84% 22%;
+    --chart-2: 38 100% 55%;
+    --chart-3: 204 35% 45%;
+    --chart-4: 210 26% 35%;
+    --chart-5: 0 65% 48%;
+    --sidebar-background: 202 84% 17%;
+    --sidebar-foreground: 0 0% 97%;
+    --sidebar-primary: 38 100% 58%;
+    --sidebar-primary-foreground: 210 26% 12%;
+    --sidebar-accent: 202 45% 26%;
+    --sidebar-accent-foreground: 0 0% 96%;
+    --sidebar-border: 202 40% 28%;
+    --sidebar-ring: 38 100% 55%;
+  }
+
+  /* User preference: Sunset (#355C7D, #725A7A, #C56C86, #FF7582) */
+  html[data-color-scheme="sunset"] {
+    --background: 212 28% 16%;
+    --foreground: 0 0% 96%;
+    --card: 206 32% 22%;
+    --card-foreground: 0 0% 96%;
+    --popover: 212 28% 12%;
+    --popover-foreground: 0 0% 96%;
+    --primary: 355 100% 72%;
+    --primary-foreground: 212 35% 10%;
+    --secondary: 286 18% 40%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 206 24% 26%;
+    --muted-foreground: 0 0% 72%;
+    --accent: 342 44% 58%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 206 22% 32%;
+    --input: 206 22% 28%;
+    --ring: 355 100% 68%;
+    --chart-1: 355 100% 72%;
+    --chart-2: 342 44% 58%;
+    --chart-3: 286 18% 48%;
+    --chart-4: 206 40% 45%;
+    --chart-5: 38 90% 58%;
+    --sidebar-background: 212 32% 12%;
+    --sidebar-foreground: 0 0% 94%;
+    --sidebar-primary: 355 100% 72%;
+    --sidebar-primary-foreground: 212 35% 8%;
+    --sidebar-accent: 286 18% 34%;
+    --sidebar-accent-foreground: 0 0% 96%;
+    --sidebar-border: 206 20% 26%;
+    --sidebar-ring: 355 100% 65%;
+  }
+
+  /* User preference: Orange drip (#051821, #1A4645, #266867, #F58800, #F8BC24) */
+  html[data-color-scheme="orange_drip"] {
+    --background: 199 75% 7%;
+    --foreground: 45 25% 94%;
+    --card: 178 42% 16%;
+    --card-foreground: 45 20% 94%;
+    --popover: 199 70% 9%;
+    --popover-foreground: 45 25% 94%;
+    --primary: 33 100% 48%;
+    --primary-foreground: 199 80% 6%;
+    --secondary: 179 40% 26%;
+    --secondary-foreground: 45 25% 94%;
+    --muted: 178 32% 18%;
+    --muted-foreground: 42 25% 72%;
+    --accent: 42 93% 55%;
+    --accent-foreground: 199 80% 7%;
+    --destructive: 0 62% 48%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 178 35% 24%;
+    --input: 178 32% 20%;
+    --ring: 33 100% 50%;
+    --chart-1: 33 100% 50%;
+    --chart-2: 42 93% 55%;
+    --chart-3: 179 44% 40%;
+    --chart-4: 178 35% 55%;
+    --chart-5: 286 30% 55%;
+    --sidebar-background: 199 78% 5%;
+    --sidebar-foreground: 45 22% 92%;
+    --sidebar-primary: 33 100% 48%;
+    --sidebar-primary-foreground: 199 80% 5%;
+    --sidebar-accent: 178 38% 14%;
+    --sidebar-accent-foreground: 45 22% 92%;
+    --sidebar-border: 178 30% 18%;
+    --sidebar-ring: 42 93% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "branding": {
+    "appName": "GreenThumb Inc",
+    "tagline": "Garden Portal"
+  },
+  "paymentGateway": {
+    "provider": "payfast",
+    "payfast": {
+      "merchantId": "",
+      "merchantKey": "",
+      "passphrase": "",
+      "sandbox": true
+    }
+  }
+}

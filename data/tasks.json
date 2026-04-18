@@ -1,0 +1,48 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "userId": "1",
+      "type": "independent",
+      "title": "Order mulch delivery",
+      "dueDate": "2026-02-15",
+      "recurrence": "none",
+      "completed": false,
+      "createdAt": "2026-02-10T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "userId": "1",
+      "type": "garden",
+      "gardenId": "1",
+      "title": "Water basil and mint",
+      "dueDate": "2026-02-10",
+      "recurrence": "daily",
+      "completed": false,
+      "createdAt": "2026-02-09T08:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "userId": "1",
+      "type": "garden",
+      "gardenId": "1",
+      "title": "Check tomato stakes",
+      "dueDate": "2026-02-10",
+      "recurrence": "weekly",
+      "completed": false,
+      "createdAt": "2026-02-08T14:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "userId": "1",
+      "type": "plant",
+      "gardenId": "1",
+      "plantId": "1",
+      "title": "Harvest ripe tomatoes",
+      "dueDate": "2026-02-12",
+      "recurrence": "none",
+      "completed": false,
+      "createdAt": "2026-02-10T09:00:00.000Z"
+    }
+  ]
+}

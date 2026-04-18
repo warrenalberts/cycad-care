@@ -1,0 +1,16 @@
+{
+  "preferences": {
+    "1": {
+      "unit": "metric",
+      "currency": "USD"
+    },
+    "2": {
+      "unit": "imperial",
+      "currency": "USD"
+    },
+    "admin": {
+      "unit": "metric",
+      "currency": "USD"
+    }
+  }
+}

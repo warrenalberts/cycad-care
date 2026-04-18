@@ -1,0 +1,89 @@
+{
+  "reports": [
+    {
+      "id": "1",
+      "userId": "1",
+      "gardenId": "1",
+      "month": "February",
+      "year": 2026,
+      "totalPlantsCount": 8,
+      "totalInvestment": 65.37,
+      "totalMarketValue": 95.50,
+      "profitMargin": "46.1%",
+      "plantsByCategory": {
+        "Vegetable": 2,
+        "Herb": 2,
+        "Flower": 2,
+        "Fruit": 1
+      },
+      "plantsByStatus": {
+        "thriving": 3,
+        "healthy": 2,
+        "growing": 2,
+        "needsAttention": 1
+      },
+      "monthlyGrowth": "12%",
+      "successRate": "87.5%"
+    }
+  ],
+  "trends": [
+    {
+      "date": "2026-01-01",
+      "totalPlants": 6,
+      "thriving": 2,
+      "healthy": 2,
+      "growing": 2,
+      "needsAttention": 0
+    },
+    {
+      "date": "2026-01-15",
+      "totalPlants": 7,
+      "thriving": 2,
+      "healthy": 3,
+      "growing": 2,
+      "needsAttention": 0
+    },
+    {
+      "date": "2026-02-01",
+      "totalPlants": 8,
+      "thriving": 3,
+      "healthy": 2,
+      "growing": 2,
+      "needsAttention": 1
+    },
+    {
+      "date": "2026-02-10",
+      "totalPlants": 8,
+      "thriving": 3,
+      "healthy": 2,
+      "growing": 2,
+      "needsAttention": 1
+    }
+  ],
+  "categoryValue": [
+    {
+      "category": "Vegetable",
+      "investment": 16.98,
+      "marketValue": 24.50,
+      "profitMargin": "44.3%"
+    },
+    {
+      "category": "Herb",
+      "investment": 8.00,
+      "marketValue": 12.00,
+      "profitMargin": "50%"
+    },
+    {
+      "category": "Flower",
+      "investment": 33.99,
+      "marketValue": 47.00,
+      "profitMargin": "38.3%"
+    },
+    {
+      "category": "Fruit",
+      "investment": 4.50,
+      "marketValue": 7.00,
+      "profitMargin": "55.6%"
+    }
+  ]
+}

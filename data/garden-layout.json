@@ -1,0 +1,69 @@
+{
+  "gardens": [
+    {
+      "id": "1",
+      "userId": "1",
+      "name": "My Garden",
+      "width": 1000,
+      "height": 600,
+      "plantPositions": [
+        {
+          "plantId": "1",
+          "x": 81,
+          "y": 531,
+          "zoneLabel": "1"
+        },
+        {
+          "plantId": "2",
+          "x": 325,
+          "y": 581,
+          "zoneLabel": "2"
+        },
+        {
+          "plantId": "3",
+          "x": 669,
+          "y": 546,
+          "zoneLabel": "3"
+        },
+        {
+          "plantId": "4",
+          "x": 767,
+          "y": 204,
+          "zoneLabel": "4"
+        },
+        {
+          "plantId": "5",
+          "x": 208,
+          "y": 548,
+          "zoneLabel": "5"
+        },
+        {
+          "plantId": "6",
+          "x": 493,
+          "y": 598,
+          "zoneLabel": "6"
+        },
+        {
+          "plantId": "7",
+          "x": 153,
+          "y": 546,
+          "zoneLabel": "7"
+        },
+        {
+          "plantId": "8",
+          "x": 746,
+          "y": 557,
+          "zoneLabel": "8"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "userId": "1",
+      "name": "Site C",
+      "width": 1000,
+      "height": 600,
+      "plantPositions": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "eventTypes": [
+    {
+      "id": "cone",
+      "label": "Cone",
+      "fields": ["date", "number"]
+    },
+    {
+      "id": "new-flush",
+      "label": "New flush",
+      "fields": ["date", "number"]
+    },
+    {
+      "id": "sucker-spotted",
+      "label": "Sucker spotted",
+      "fields": ["date"]
+    }
+  ]
+}

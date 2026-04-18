@@ -1,0 +1,25 @@
+{
+  "statuses": [
+    {"id": "thriving", "label": "Thriving"},
+    {"id": "healthy", "label": "Healthy"},
+    {"id": "growing", "label": "Growing"},
+    {"id": "needs-attention", "label": "Needs Attention"}
+  ],
+  "categories": [
+    {"id": "Vegetable", "label": "Vegetable"},
+    {"id": "Herb", "label": "Herb"},
+    {"id": "Flower", "label": "Flower"},
+    {"id": "Fruit", "label": "Fruit"},
+    {"id": "Other", "label": "Other"}
+  ],
+  "sunlight": [
+    {"id": "Full Sun", "label": "Full Sun"},
+    {"id": "Partial Shade", "label": "Partial Shade"},
+    {"id": "Full Shade", "label": "Full Shade"}
+  ],
+  "offshootTypes": [
+    {"id": "offshoot", "label": "Off-shoot"},
+    {"id": "sucker", "label": "Sucker"},
+    {"id": "pup", "label": "Pup"}
+  ]
+}

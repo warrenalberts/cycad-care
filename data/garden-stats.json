@@ -1,0 +1,39 @@
+{
+  "stats": {
+    "1": {
+      "totalPlants": 8,
+      "thriving": 3,
+      "healthy": 2,
+      "growing": 2,
+      "needsAttention": 1,
+      "todaysTasks": [
+        "Water basil and mint",
+        "Check tomato stakes",
+        "Apply neem oil to roses",
+        "Harvest ripe strawberries"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-02-10",
+          "action": "Watered basil, mint, and strawberry plants"
+        },
+        {
+          "date": "2026-02-09",
+          "action": "Fertilized tomato and pepper plants"
+        },
+        {
+          "date": "2026-02-08",
+          "action": "Pruned lavender after blooming cycle"
+        },
+        {
+          "date": "2026-02-07",
+          "action": "Staked sunflower for wind support"
+        },
+        {
+          "date": "2026-02-06",
+          "action": "Harvested basil leaves for cooking"
+        }
+      ]
+    }
+  }
+}
