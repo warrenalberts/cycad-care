@@ -8,10 +8,14 @@ phases:
       nodejs: 20
     commands:
       - node --version
-      - npm ci
+      - corepack enable
+      - corepack prepare pnpm@9.14.2 --activate
+      - pnpm --version
+      # npm ci fails on react-day-picker vs date-fns@4 peer range; pnpm matches local/lockfile.
+      - pnpm install --frozen-lockfile
   build:
     commands:
-      - npm run build
+      - pnpm run build
 
 # Add an `artifacts:` block when you need CodeBuild output (e.g. S3 deploy).
 # Avoid `**/*` — it uploads all of `node_modules` and is very slow.
