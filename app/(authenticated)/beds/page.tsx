@@ -296,6 +296,7 @@ export default function BedsPage() {
                                 size="sm"
                                 onClick={() => openEdit(b)}
                                 aria-label="Edit"
+                                title={`Edit ${b.name}`}
                               >
                                 <Pencil className="h-4 w-4" />
                               </Button>
@@ -306,6 +307,7 @@ export default function BedsPage() {
                                 onClick={() => deleteBed(b.id)}
                                 disabled={deletingId === b.id}
                                 aria-label="Delete"
+                                title={deletingId === b.id ? "Deleting..." : `Delete ${b.name}`}
                               >
                                 {deletingId === b.id ? (
                                   <Loader2 className="h-4 w-4 animate-spin" />

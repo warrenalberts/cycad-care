@@ -304,7 +304,13 @@ export default function PollenBankPage() {
                           </TableCell>
                           <TableCell className="p-3">
                             <div className="flex items-center gap-1">
-                              <Button variant="outline" size="sm" onClick={() => openEdit(e)} aria-label="Edit">
+                              <Button
+                                variant="outline"
+                                size="sm"
+                                onClick={() => openEdit(e)}
+                                aria-label="Edit"
+                                title={`Edit ${e.name}`}
+                              >
                                 <Pencil className="h-4 w-4" />
                               </Button>
                               <Button
@@ -314,6 +320,7 @@ export default function PollenBankPage() {
                                 onClick={() => deleteEntry(e.id)}
                                 disabled={deletingId === e.id}
                                 aria-label="Delete"
+                                title={deletingId === e.id ? "Deleting..." : `Delete ${e.name}`}
                               >
                                 {deletingId === e.id ? (
                                   <Loader2 className="h-4 w-4 animate-spin" />
