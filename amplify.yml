@@ -1,0 +1,21 @@
+# AWS Amplify Hosting — https://docs.aws.amazon.com/amplify/latest/userguide/build-settings.html
+# Build image has Node/npm but not pnpm; this app uses pnpm-lock.yaml + frozen-lockfile installs.
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        # Default build image includes npm; install pnpm then match local lockfile.
+        - npm install -g pnpm@9.14.2
+        - pnpm install --frozen-lockfile
+    build:
+      commands:
+        - pnpm run build
+  artifacts:
+    baseDirectory: .next
+    files:
+      - "**/*"
+  cache:
+    paths:
+      - node_modules/**/*
+      - .next/cache/**/*
